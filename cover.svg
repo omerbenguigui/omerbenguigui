@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="212" viewBox="0 0 1100 212" role="img" aria-label="Omer Benguigui, Computer Science at HIT">
+<rect width="1100" height="212" rx="20" fill="#0a1121"/>
+<g font-family="DejaVu Sans,Arial,sans-serif"><text x="46" y="98" font-size="56" font-weight="bold" fill="#f5f8ff">Omer Benguigui</text>
+<text x="50" y="152" font-size="22" fill="#afc1da">Computer Science  /  Holon Institute of Technology</text></g>
+<g fill="none" stroke-width="5" stroke-linecap="round"><path stroke="#55dbff" d="M706 66H770Q790 66 810 86L855 131Q875 151 895 151H1040"/><path stroke="#ffbe67" d="M706 151H780Q800 151 820 131L865 86Q885 66 905 66H1040"/><path stroke="#53e5bd" d="M706 109H1040"/></g>
+<g fill="#0a1121" stroke-width="5"><circle cx="740" cy="66" r="10" stroke="#55dbff"/><circle cx="990" cy="151" r="10" stroke="#55dbff"/><circle cx="945" cy="66" r="10" stroke="#ffbe67"/><circle cx="767" cy="151" r="10" stroke="#ffbe67"/><circle cx="891" cy="109" r="10" stroke="#53e5bd"/></g></svg>

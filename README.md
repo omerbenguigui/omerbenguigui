@@ -1,6 +1,10 @@
 ![Omer Benguigui • Computer Science at Holon Institute of Technology](https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/cover.svg)
 
-I’m a computer science student at HIT, based in Ashdod, Israel. I build software in **Python and C**, from a security investigation lab to a multiplayer guessing game. I’m looking for a student or entry-level software development role.
+I’m Omer, a computer science student at **Holon Institute of Technology (HIT)** based in Ashdod, Israel. I work with **C, C++ and Python**. I’m especially interested in how software handles many users at once and how developers can make networked applications more secure.
+
+I put the data structures and algorithms I study into practice in my projects. In **CodeBreaker**, I built a solver that uses feedback from each guess to rule out impossible codes. In my **Python chat server**, I gave each client its own message queue so one slow connection wouldn’t hold up the entire room.
+
+I’m looking for a **student or entry-level software development role**, particularly in backend development, networking or security.
 
 [LinkedIn](https://www.linkedin.com/in/omer-benguigui-04296835a/) · [Email me](mailto:omerbenguigui16@gmail.com)
 

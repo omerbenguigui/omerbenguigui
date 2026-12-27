@@ -1,10 +1,12 @@
 ![Omer Benguigui · Computer Science Student | Cybersecurity & Software Development](https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/cover.svg?v=3)
 
-I’m based in Ashdod, Israel, and study computer science at **Holon Institute of Technology**. My flagship project is [CyberWatch](https://github.com/omerbenguigui/CyberWatch). I’m looking for a **student or junior role in cybersecurity, SOC analysis or software development**.
+I’m based in Ashdod, Israel, and study computer science at **Holon Institute of Technology**. My flagship project is [CyberWatch](https://github.com/omerbenguigui/CyberWatch). I’m looking for a **student or junior role in cybersecurity, SOC analysis, networking or software development**.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-00695e?style=flat-square)](https://omer-benguigui.impressiveoak17.chatgpt.site/) [![Public CV](https://img.shields.io/badge/CV-PDF-163344?style=flat-square)](https://omer-benguigui.impressiveoak17.chatgpt.site/Omer-Benguigui.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1666A1?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/omer-benguigui-04296835a/) [![Email](https://img.shields.io/badge/Email-163344?style=flat-square&logo=gmail&logoColor=white)](mailto:omerbenguigui16@gmail.com)
 
-![Tools I use](https://skillicons.dev/icons?i=python,cpp,c,linux,cs,git&theme=dark)
+**Programming** · C, C++ and Python  
+**Data** · SQL  
+**Focus** · Cybersecurity, networking and software development
 
 **Try in your browser** · [Investigate an alert](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#investigations) · [Explore system monitoring](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#monitoring) · [Play Code Breaker](https://omer-benguigui.impressiveoak17.chatgpt.site/play/index.html) · [תיק עבודות בעברית](https://omer-benguigui.impressiveoak17.chatgpt.site/he.html)
 

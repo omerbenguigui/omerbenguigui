@@ -20,9 +20,9 @@ I’m based in Ashdod, Israel, and study computer science at **Holon Institute o
 
 [System monitoring](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#monitoring) · [PulseLog in CyberWatch](https://github.com/omerbenguigui/CyberWatch/tree/main/PulseLog) tracks CPU, RAM and disk usage locally and counts log levels across up to 16 files using C++20 threads.
 
-[Watch 4:16](https://raw.githubusercontent.com/omerbenguigui/CyberWatch/main/docs/walkthrough.mp4) · [Detection rules](https://github.com/omerbenguigui/CyberWatch/blob/main/app/detection.py) · [Tests](https://github.com/omerbenguigui/CyberWatch/actions) · [Lab guide](https://github.com/omerbenguigui/CyberWatch#readme)
+[Watch 4:16](https://omer-benguigui.impressiveoak17.chatgpt.site/cyberwatch.html) · [Detection rules](https://github.com/omerbenguigui/CyberWatch/blob/main/app/detection.py) · [Tests](https://github.com/omerbenguigui/CyberWatch/actions) · [Lab guide](https://github.com/omerbenguigui/CyberWatch#readme)
 
-<a href="https://raw.githubusercontent.com/omerbenguigui/CyberWatch/main/docs/walkthrough.mp4"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/CyberWatch.png" alt="Watch the CyberWatch walkthrough"/></a>
+<a href="https://omer-benguigui.impressiveoak17.chatgpt.site/cyberwatch.html"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/CyberWatch.png?v=full256" alt="Watch the CyberWatch walkthrough"/></a>
 
 ### [Client-server chat](https://github.com/omerbenguigui/Python-Client-Server-Chat)
 
@@ -30,9 +30,9 @@ I’m based in Ashdod, Israel, and study computer science at **Holon Institute o
 
 Exchange private and group messages from a desktop or terminal client. I gave each connection a bounded send queue so one slow client cannot stall the room.
 
-[Watch 2:36](https://raw.githubusercontent.com/omerbenguigui/Python-Client-Server-Chat/main/docs/walkthrough.mp4) · [Connection handling](https://github.com/omerbenguigui/Python-Client-Server-Chat/blob/main/connection.py) · [Tests](https://github.com/omerbenguigui/Python-Client-Server-Chat/actions)
+[Watch 2:36](https://omer-benguigui.impressiveoak17.chatgpt.site/chat.html) · [Connection handling](https://github.com/omerbenguigui/Python-Client-Server-Chat/blob/main/connection.py) · [Tests](https://github.com/omerbenguigui/Python-Client-Server-Chat/actions)
 
-<a href="https://raw.githubusercontent.com/omerbenguigui/Python-Client-Server-Chat/main/docs/walkthrough.mp4"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/Python-Client-Server-Chat.png" alt="Watch the Client-server chat walkthrough"/></a>
+<a href="https://omer-benguigui.impressiveoak17.chatgpt.site/chat.html"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/Python-Client-Server-Chat.png?v=full156" alt="Watch the Client-server chat walkthrough"/></a>
 
 ## Business applications
 
@@ -44,9 +44,9 @@ MiniMarket and Budget Manager run independently. Open the same local business in
 
 Scan a basket, apply discounts and return a single item. The C engine allocates partial refunds in cents so the final refund matches the original charge.
 
-[Watch 2:44](https://raw.githubusercontent.com/omerbenguigui/MiniMarket-C-Project/main/docs/studio-tour.mp4) · [Pricing engine](https://github.com/omerbenguigui/MiniMarket-C-Project/blob/main/studio/core.c) · [Tests](https://github.com/omerbenguigui/MiniMarket-C-Project/actions) · [Windows](https://github.com/omerbenguigui/MiniMarket-C-Project/releases/latest)
+[Watch 2:44](https://omer-benguigui.impressiveoak17.chatgpt.site/minimarket.html) · [Pricing engine](https://github.com/omerbenguigui/MiniMarket-C-Project/blob/main/studio/core.c) · [Tests](https://github.com/omerbenguigui/MiniMarket-C-Project/actions) · [Windows](https://github.com/omerbenguigui/MiniMarket-C-Project/releases/latest)
 
-<a href="https://raw.githubusercontent.com/omerbenguigui/MiniMarket-C-Project/main/docs/studio-tour.mp4"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/MiniMarket-C-Project.png" alt="Watch the MiniMarket walkthrough"/></a>
+<a href="https://omer-benguigui.impressiveoak17.chatgpt.site/minimarket.html"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/MiniMarket-C-Project.png?v=full164" alt="Watch the MiniMarket walkthrough"/></a>
 
 ### [Budget Manager](https://github.com/omerbenguigui/Budget-System)
 
@@ -54,9 +54,9 @@ Scan a basket, apply discounts and return a single item. The C engine allocates 
 
 Follow a receipt through sales, cost of goods and restocking. Version checks prevent a stale window from overwriting new entries. Owners can transfer encrypted snapshots between computers.
 
-[Watch 2:52](https://raw.githubusercontent.com/omerbenguigui/Budget-System/main/docs/studio-tour.mp4) · [Data and permissions](https://github.com/omerbenguigui/Budget-System/blob/main/studio/service.py) · [Tests](https://github.com/omerbenguigui/Budget-System/actions) · [Windows](https://github.com/omerbenguigui/Budget-System/releases/latest)
+[Watch 2:52](https://omer-benguigui.impressiveoak17.chatgpt.site/budget.html) · [Data and permissions](https://github.com/omerbenguigui/Budget-System/blob/main/studio/service.py) · [Tests](https://github.com/omerbenguigui/Budget-System/actions) · [Windows](https://github.com/omerbenguigui/Budget-System/releases/latest)
 
-<a href="https://raw.githubusercontent.com/omerbenguigui/Budget-System/main/docs/studio-tour.mp4"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/Budget-System.png" alt="Watch the Budget Manager walkthrough"/></a>
+<a href="https://omer-benguigui.impressiveoak17.chatgpt.site/budget.html"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/Budget-System.png?v=full172" alt="Watch the Budget Manager walkthrough"/></a>
 
 **Try the integration** · [Encrypted restore demo](https://github.com/omerbenguigui/omerbenguigui/tree/main/integration) · [Two-window guide](https://github.com/omerbenguigui/Budget-System/blob/main/studio/README.md#two-windows-one-business) · [Refund and access tests](https://github.com/omerbenguigui/MiniMarket-C-Project/blob/main/studio/test_studio.py)
 
@@ -68,6 +68,6 @@ Follow a receipt through sales, cost of goods and restocking. Version checks pre
 
 Play in English or Hebrew on a phone or PC. The browser runs the C engine through WebAssembly and shares solo progress with the Windows game. The solver uses each round of feedback to eliminate inconsistent candidates from a search space of up to 151,200 codes.
 
-[Play now](https://omer-benguigui.impressiveoak17.chatgpt.site/play/index.html) · [Watch 1:42](https://raw.githubusercontent.com/omerbenguigui/CodeBreaker-Game/main/docs/walkthrough.mp4) · [Solver](https://github.com/omerbenguigui/CodeBreaker-Game/blob/main/game.c) · [Tests](https://github.com/omerbenguigui/CodeBreaker-Game/actions) · [Windows](https://github.com/omerbenguigui/CodeBreaker-Game/releases/latest)
+[Play now](https://omer-benguigui.impressiveoak17.chatgpt.site/play/index.html) · [Watch 1:42](https://omer-benguigui.impressiveoak17.chatgpt.site/codebreaker.html) · [Solver](https://github.com/omerbenguigui/CodeBreaker-Game/blob/main/game.c) · [Tests](https://github.com/omerbenguigui/CodeBreaker-Game/actions) · [Windows](https://github.com/omerbenguigui/CodeBreaker-Game/releases/latest)
 
-<a href="https://raw.githubusercontent.com/omerbenguigui/CodeBreaker-Game/main/docs/walkthrough.mp4"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/CodeBreaker-Game.png" alt="Watch the Code Breaker walkthrough"/></a>
+<a href="https://omer-benguigui.impressiveoak17.chatgpt.site/codebreaker.html"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/CodeBreaker-Game.png?v=full102" alt="Watch the Code Breaker walkthrough"/></a>

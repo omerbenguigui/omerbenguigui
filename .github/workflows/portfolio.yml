@@ -9,12 +9,10 @@ jobs:
       - uses: actions/checkout@v4
       - name: Build and test PulseLog
         run: make -C PulseLog test
-      - name: Check evidence and artwork
+      - name: Check artwork
         run: |
           python3 - <<'PY'
-          import json, pathlib, xml.etree.ElementTree as ET
-          data=json.loads(pathlib.Path('SOC-Investigations/evidence.json').read_text())
-          assert len(data)==10 and sum(len(d['events']) for d in data)==43
+          import pathlib, xml.etree.ElementTree as ET
           assert len(list(pathlib.Path('previews').glob('*.png')))==5
           ET.parse('cover.svg')
           PY

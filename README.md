@@ -12,7 +12,7 @@ I’m based in Ashdod, Israel, and study computer science at **Holon Institute o
 
 **Python · JavaScript · SQL**
 
-[Open the live SOC lab](https://cyberwatch-omer.impressiveoak17.chatgpt.site/) or [review my ten investigations](https://github.com/omerbenguigui/omerbenguigui/tree/main/SOC-Investigations). I replayed 43 synthetic events through the Python detector and documented what it caught, two false alarms and one missed incident.
+[Open the live SOC lab](https://cyberwatch-omer.impressiveoak17.chatgpt.site/) or [review my ten investigations](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#investigations). I replayed 43 synthetic events through the Python detector and documented what it caught, two false alarms and one missed incident.
 
 [Watch 2:52](https://raw.githubusercontent.com/omerbenguigui/CyberWatch/main/docs/walkthrough.mp4) · [Detection rules](https://github.com/omerbenguigui/CyberWatch/blob/main/app/detection.py) · [Tests](https://github.com/omerbenguigui/CyberWatch/actions) · [Lab guide](https://github.com/omerbenguigui/CyberWatch#readme)
 

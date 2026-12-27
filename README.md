@@ -1,16 +1,16 @@
 ![Omer Benguigui · Computer Science Student | Cybersecurity & Software Development](https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/cover.svg?v=3)
 
-I’m based in Ashdod, Israel, and study computer science at **Holon Institute of Technology**. My flagship project is [CyberWatch](https://github.com/omerbenguigui/CyberWatch). I’m looking for a **student or junior role in cybersecurity, SOC analysis or backend engineering**.
+I’m based in Ashdod, Israel, and study computer science at **Holon Institute of Technology**. My flagship project is [CyberWatch](https://github.com/omerbenguigui/CyberWatch). I’m looking for a **student or junior role in cybersecurity, SOC analysis or software development**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1666A1?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/omer-benguigui-04296835a/) [![Email](https://img.shields.io/badge/Email-163344?style=flat-square&logo=gmail&logoColor=white)](mailto:omerbenguigui16@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00695e?style=flat-square)](https://omer-benguigui.impressiveoak17.chatgpt.site/) [![Public CV](https://img.shields.io/badge/CV-PDF-163344?style=flat-square)](https://omer-benguigui.impressiveoak17.chatgpt.site/Omer-Benguigui.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1666A1?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/omer-benguigui-04296835a/) [![Email](https://img.shields.io/badge/Email-163344?style=flat-square&logo=gmail&logoColor=white)](mailto:omerbenguigui16@gmail.com)
 
-![Tools I use](https://skillicons.dev/icons?i=python,cpp,c,linux,fastapi,sqlite,docker,git&theme=dark)
+![Tools I use](https://skillicons.dev/icons?i=python,cpp,c,linux,cs,git&theme=dark)
 
 ## Security and networking
 
 ### [CyberWatch](https://github.com/omerbenguigui/CyberWatch)
 
-**Python · FastAPI · JavaScript · SQLite**
+**Python · JavaScript · SQL**
 
 [Open the live SOC lab](https://cyberwatch-omer.impressiveoak17.chatgpt.site/) or [review my ten investigations](https://github.com/omerbenguigui/omerbenguigui/tree/main/SOC-Investigations). I replayed 43 synthetic events through the Python detector and documented what it caught, two false alarms and one missed incident.
 
@@ -20,7 +20,7 @@ I’m based in Ashdod, Israel, and study computer science at **Holon Institute o
 
 ### [Client-server chat](https://github.com/omerbenguigui/Python-Client-Server-Chat)
 
-**Python · TCP · TLS · SQLite · Docker**
+**Python · TCP · TLS · SQL**
 
 Exchange private and group messages from a desktop or terminal client. I gave each connection a bounded send queue so one slow client cannot stall the room.
 
@@ -38,7 +38,7 @@ MiniMarket and Budget Manager run independently. Open the same local business in
 
 ### [MiniMarket](https://github.com/omerbenguigui/MiniMarket-C-Project)
 
-**C11 · Python · JavaScript · SQLite**
+**C11 · Python · JavaScript · SQL**
 
 Scan a basket, apply discounts and return a single item. The C engine allocates partial refunds in cents so the final refund matches the original charge.
 
@@ -48,7 +48,7 @@ Scan a basket, apply discounts and return a single item. The C engine allocates 
 
 ### [Budget Manager](https://github.com/omerbenguigui/Budget-System)
 
-**C11 · Python · SQLite · Supabase**
+**C11 · Python · SQL**
 
 Follow a receipt through sales, cost of goods and restocking. Version checks prevent a stale window from overwriting new entries. Owners can transfer encrypted snapshots between computers.
 

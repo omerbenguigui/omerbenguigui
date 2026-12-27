@@ -1,6 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="212" viewBox="0 0 1100 212" role="img" aria-label="Omer Benguigui, Computer Science at HIT">
-<rect width="1100" height="212" rx="20" fill="#0a1121"/>
-<g font-family="DejaVu Sans,Arial,sans-serif"><text x="46" y="98" font-size="56" font-weight="bold" fill="#f5f8ff">Omer Benguigui</text>
-<text x="50" y="152" font-size="22" fill="#afc1da">Computer Science  /  Holon Institute of Technology</text></g>
-<g fill="none" stroke-width="5" stroke-linecap="round"><path stroke="#55dbff" d="M706 66H770Q790 66 810 86L855 131Q875 151 895 151H1040"/><path stroke="#ffbe67" d="M706 151H780Q800 151 820 131L865 86Q885 66 905 66H1040"/><path stroke="#53e5bd" d="M706 109H1040"/></g>
-<g fill="#0a1121" stroke-width="5"><circle cx="740" cy="66" r="10" stroke="#55dbff"/><circle cx="990" cy="151" r="10" stroke="#55dbff"/><circle cx="945" cy="66" r="10" stroke="#ffbe67"/><circle cx="767" cy="151" r="10" stroke="#ffbe67"/><circle cx="891" cy="109" r="10" stroke="#53e5bd"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="248" viewBox="0 0 1120 248" role="img" aria-label="Omer Benguigui · Software portfolio">
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#091523"/><stop offset="1" stop-color="#132f41"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#7298ae" opacity=".3"/></pattern>
+</defs>
+<rect width="1120" height="248" fill="url(#bg)" rx="22"/>
+<rect x="660" y="10" width="440" height="225" fill="url(#dots)"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="48" y="56" fill="#79eac6" font-size="17" letter-spacing="4">SOFTWARE PORTFOLIO</text>
+<text x="44" y="136" fill="#f5f9fc" font-size="65" font-weight="bold">Omer Benguigui</text>
+<text x="48" y="192" fill="#bed0df" font-size="23">Computer Science · Holon Institute of Technology</text>
+</g>
+<g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#74e7bc" d="M692 181H757L873 65H1040"/>
+<path stroke="#ffbc68" d="M692 65H778L894 181H1040"/>
+<path stroke="#84caff" d="M692 123H1040"/>
+<g fill="#102638"><g stroke="#74e7bc"><circle cx="757" cy="181" r="10"/><circle cx="987" cy="65" r="10"/></g>
+<g stroke="#ffbc68"><circle cx="778" cy="65" r="10"/><circle cx="959" cy="181" r="10"/></g>
+<g stroke="#84caff"><circle cx="720" cy="123" r="10"/><circle cx="1021" cy="123" r="10"/></g></g>
+</g></svg>

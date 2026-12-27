@@ -1,6 +1,12 @@
-![Omer Benguigui · Computer Science at Holon Institute of Technology](https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/cover.svg)
+![Omer Benguigui · Computer Science Student | Cybersecurity & Software Development](https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/cover.svg?v=2)
 
-I’m a computer science student at **Holon Institute of Technology**, based in Ashdod, Israel. I’m looking for a **student or junior role in security, backend development or networking**.
+I’m Omer, a computer science student at **Holon Institute of Technology (HIT)** based in Ashdod, Israel. I focus on **cybersecurity, network security and backend engineering**.
+
+My flagship project is **[CyberWatch](https://github.com/omerbenguigui/CyberWatch)**. I built an interactive SOC lab where you can investigate simulated phishing alerts and document your decisions. Its Python mini-SIEM monitors security events, detects suspicious activity and maps detection rules to MITRE ATT&CK techniques.
+
+I work with **C, C++ and Python** and have hands-on experience with network programming, multithreading, databases and secure client-server communication.
+
+I’m looking for a **student or entry-level role in cybersecurity, SOC analysis, security engineering or backend development**.
 
 [LinkedIn](https://www.linkedin.com/in/omer-benguigui-04296835a/) · [Email](mailto:omerbenguigui16@gmail.com) · [All repositories](https://github.com/omerbenguigui?tab=repositories)
 

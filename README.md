@@ -60,10 +60,10 @@ Follow a receipt through sales, cost of goods and restocking. Version checks pre
 
 ### [Code Breaker](https://github.com/omerbenguigui/CodeBreaker-Game)
 
-**C11 · MSVC · GCC · GitHub Actions**
+**C11 · WebAssembly · MSVC · GCC · GitHub Actions**
 
 Play against a friend or let the computer guess. The solver uses each round of feedback to eliminate inconsistent candidates from a search space of up to 151,200 codes.
 
-[Watch 1:42](https://raw.githubusercontent.com/omerbenguigui/CodeBreaker-Game/main/docs/walkthrough.mp4) · [Solver](https://github.com/omerbenguigui/CodeBreaker-Game/blob/main/game.c) · [Tests](https://github.com/omerbenguigui/CodeBreaker-Game/actions) · [Windows](https://github.com/omerbenguigui/CodeBreaker-Game/releases/latest)
+[Play now](https://omer-benguigui.impressiveoak17.chatgpt.site/play/index.html) · [Watch 1:42](https://raw.githubusercontent.com/omerbenguigui/CodeBreaker-Game/main/docs/walkthrough.mp4) · [Solver](https://github.com/omerbenguigui/CodeBreaker-Game/blob/main/game.c) · [Tests](https://github.com/omerbenguigui/CodeBreaker-Game/actions) · [Windows](https://github.com/omerbenguigui/CodeBreaker-Game/releases/latest)
 
 <a href="https://raw.githubusercontent.com/omerbenguigui/CodeBreaker-Game/main/docs/walkthrough.mp4"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/CodeBreaker-Game.png" alt="Watch the Code Breaker walkthrough"/></a>

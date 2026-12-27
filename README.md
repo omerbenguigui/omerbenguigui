@@ -56,7 +56,7 @@ Follow a receipt through sales, cost of goods and restocking. Version checks pre
 
 <a href="https://raw.githubusercontent.com/omerbenguigui/Budget-System/main/docs/studio-tour.mp4"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/Budget-System.png" alt="Watch the Budget Manager walkthrough"/></a>
 
-**Try the integration** · [Two-window guide](https://github.com/omerbenguigui/Budget-System/blob/main/studio/README.md#two-windows-one-business) · [Refund and access tests](https://github.com/omerbenguigui/MiniMarket-C-Project/blob/main/studio/test_studio.py)
+**Try the integration** · [Encrypted restore demo](https://github.com/omerbenguigui/omerbenguigui/tree/main/integration) · [Two-window guide](https://github.com/omerbenguigui/Budget-System/blob/main/studio/README.md#two-windows-one-business) · [Refund and access tests](https://github.com/omerbenguigui/MiniMarket-C-Project/blob/main/studio/test_studio.py)
 
 ## Algorithms in C
 

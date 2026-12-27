@@ -18,3 +18,31 @@ jobs:
           assert len(list(pathlib.Path('previews').glob('*.png')))==5
           ET.parse('cover.svg')
           PY
+  transfer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: omerbenguigui
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: omerbenguigui/MiniMarket-C-Project
+          ref: v3.2.0
+          path: MiniMarket-C-Project
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: omerbenguigui/Budget-System
+          ref: v3.2.0
+          path: Budget-System
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          python -m pip install 'cryptography>=46,<51'
+          for repo in MiniMarket-C-Project Budget-System; do
+            gcc -std=c11 -fPIC -shared "$repo/studio/core.c" -o "$repo/studio/retail.so"
+          done
+          python omerbenguigui/integration/restore.py

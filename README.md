@@ -6,11 +6,13 @@ I’m based in Ashdod, Israel, and study computer science at **Holon Institute o
 
 ![Tools I use](https://skillicons.dev/icons?i=python,cpp,c,linux,cs,git&theme=dark)
 
+**Try in your browser** · [Investigate an alert](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#investigations) · [Explore system monitoring](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#monitoring) · [Play Code Breaker](https://omer-benguigui.impressiveoak17.chatgpt.site/play/index.html) · [תיק עבודות בעברית](https://omer-benguigui.impressiveoak17.chatgpt.site/he.html)
+
 ## Security and networking
 
 ### [CyberWatch](https://github.com/omerbenguigui/CyberWatch)
 
-**Python · JavaScript · SQL**
+**Python · C++20 · JavaScript · SQL**
 
 [Open the live SOC lab](https://cyberwatch-omer.impressiveoak17.chatgpt.site/) or [review my ten investigations](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#investigations). I replayed 43 synthetic events through the Python detector and documented what it caught, two false alarms and one missed incident.
 
@@ -62,7 +64,7 @@ Follow a receipt through sales, cost of goods and restocking. Version checks pre
 
 **C11 · WebAssembly · MSVC · GCC · GitHub Actions**
 
-Play against a friend or let the computer guess. The solver uses each round of feedback to eliminate inconsistent candidates from a search space of up to 151,200 codes.
+Play in English or Hebrew on a phone or PC. The browser runs the C engine through WebAssembly and shares solo progress with the Windows game. The solver uses each round of feedback to eliminate inconsistent candidates from a search space of up to 151,200 codes.
 
 [Play now](https://omer-benguigui.impressiveoak17.chatgpt.site/play/index.html) · [Watch 1:42](https://raw.githubusercontent.com/omerbenguigui/CodeBreaker-Game/main/docs/walkthrough.mp4) · [Solver](https://github.com/omerbenguigui/CodeBreaker-Game/blob/main/game.c) · [Tests](https://github.com/omerbenguigui/CodeBreaker-Game/actions) · [Windows](https://github.com/omerbenguigui/CodeBreaker-Game/releases/latest)
 

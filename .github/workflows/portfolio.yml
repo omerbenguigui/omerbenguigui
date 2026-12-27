@@ -7,8 +7,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Build and test PulseLog
-        run: make -C PulseLog test
       - name: Check artwork
         run: |
           python3 - <<'PY'

@@ -14,7 +14,9 @@ I’m based in Ashdod, Israel, and study computer science at **Holon Institute o
 
 [Open the live SOC lab](https://cyberwatch-omer.impressiveoak17.chatgpt.site/) or [review my ten investigations](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#investigations). I replayed 43 synthetic events through the Python detector and documented what it caught, two false alarms and one missed incident.
 
-[Watch 2:52](https://raw.githubusercontent.com/omerbenguigui/CyberWatch/main/docs/walkthrough.mp4) · [Detection rules](https://github.com/omerbenguigui/CyberWatch/blob/main/app/detection.py) · [Tests](https://github.com/omerbenguigui/CyberWatch/actions) · [Lab guide](https://github.com/omerbenguigui/CyberWatch#readme)
+[System monitoring](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#monitoring) · [PulseLog in CyberWatch](https://github.com/omerbenguigui/CyberWatch/tree/main/PulseLog) tracks CPU, RAM and disk usage locally and counts log levels across up to 16 files using C++20 threads.
+
+[Watch 4:16](https://raw.githubusercontent.com/omerbenguigui/CyberWatch/main/docs/walkthrough.mp4) · [Detection rules](https://github.com/omerbenguigui/CyberWatch/blob/main/app/detection.py) · [Tests](https://github.com/omerbenguigui/CyberWatch/actions) · [Lab guide](https://github.com/omerbenguigui/CyberWatch#readme)
 
 <a href="https://raw.githubusercontent.com/omerbenguigui/CyberWatch/main/docs/walkthrough.mp4"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/CyberWatch.png" alt="Watch the CyberWatch walkthrough"/></a>
 
@@ -27,10 +29,6 @@ Exchange private and group messages from a desktop or terminal client. I gave ea
 [Watch 2:36](https://raw.githubusercontent.com/omerbenguigui/Python-Client-Server-Chat/main/docs/walkthrough.mp4) · [Connection handling](https://github.com/omerbenguigui/Python-Client-Server-Chat/blob/main/connection.py) · [Tests](https://github.com/omerbenguigui/Python-Client-Server-Chat/actions)
 
 <a href="https://raw.githubusercontent.com/omerbenguigui/Python-Client-Server-Chat/main/docs/walkthrough.mp4"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/Python-Client-Server-Chat.png" alt="Watch the Client-server chat walkthrough"/></a>
-
-### [PulseLog](https://github.com/omerbenguigui/omerbenguigui/tree/main/PulseLog) · C++20 and Linux
-
-Measure host CPU and memory while scoped threads analyze up to 16 log files. [Read the code](https://github.com/omerbenguigui/omerbenguigui/blob/main/PulseLog/monitor.hpp) · [Run the tests](https://github.com/omerbenguigui/omerbenguigui/blob/main/PulseLog/README.md)
 
 ## Business applications
 

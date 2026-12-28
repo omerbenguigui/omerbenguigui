@@ -1,6 +1,8 @@
 ![Omer Benguigui · Computer Science Student | Cybersecurity & Software Development](https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/cover.svg?v=3)
 
-I’m based in Ashdod, Israel, and study computer science at **Holon Institute of Technology**. My flagship project is [CyberWatch](https://github.com/omerbenguigui/CyberWatch). I’m looking for a **student or junior role in cybersecurity, SOC analysis, networking or software development**.
+I study computer science at **Holon Institute of Technology (HIT)** and live in Ashdod, Israel. I built [CyberWatch](https://github.com/omerbenguigui/CyberWatch) to practice deciding when a security alert warrants escalation and documenting the evidence behind each decision.
+
+I’m looking for a **student or junior role in cybersecurity, SOC analysis, networking or software development**.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-00695e?style=flat-square)](https://omer-benguigui.impressiveoak17.chatgpt.site/) [![Public CV](https://img.shields.io/badge/CV-PDF-163344?style=flat-square)](https://omer-benguigui.impressiveoak17.chatgpt.site/Omer-Benguigui.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1666A1?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/omer-benguigui-04296835a/) [![Email](https://img.shields.io/badge/Email-163344?style=flat-square&logo=gmail&logoColor=white)](mailto:omerbenguigui16@gmail.com)
 
@@ -18,7 +20,7 @@ I’m based in Ashdod, Israel, and study computer science at **Holon Institute o
 
 [Open the live SOC lab](https://cyberwatch-omer.impressiveoak17.chatgpt.site/) or [review my ten investigations](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#investigations). I replayed 43 synthetic events through the Python detector and documented what it caught, two false alarms and one missed incident.
 
-[System monitoring](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#monitoring) · [PulseLog in CyberWatch](https://github.com/omerbenguigui/CyberWatch/tree/main/PulseLog) tracks CPU, RAM and disk usage locally and counts log levels across up to 16 files using C++20 threads.
+[System monitoring](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#monitoring) uses simulated data in the browser demo. In the [local setup](https://github.com/omerbenguigui/CyberWatch/tree/main/PulseLog), Node.js reads CPU, memory and disk usage, and C++20 threads count log levels across up to 16 files.
 
 [Watch 4:16](https://omer-benguigui.impressiveoak17.chatgpt.site/cyberwatch.html) · [Detection rules](https://github.com/omerbenguigui/CyberWatch/blob/main/app/detection.py) · [Tests](https://github.com/omerbenguigui/CyberWatch/actions) · [Lab guide](https://github.com/omerbenguigui/CyberWatch#readme)
 

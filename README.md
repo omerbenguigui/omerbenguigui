@@ -70,6 +70,6 @@ Follow a receipt through sales, cost of goods and restocking. Version checks pre
 
 Play in English or Hebrew on a phone or PC. The browser runs the C engine through WebAssembly and shares solo progress with the Windows game. The solver uses each round of feedback to eliminate inconsistent candidates from a search space of up to 151,200 codes.
 
-[Play now](https://omerbenguigui.github.io/portfolio/play/index.html) · [Watch 1:42](https://omerbenguigui.github.io/portfolio/codebreaker.html) · [Solver](https://github.com/omerbenguigui/CodeBreaker-Game/blob/main/game.c) · [Tests](https://github.com/omerbenguigui/CodeBreaker-Game/actions) · [Windows](https://github.com/omerbenguigui/CodeBreaker-Game/releases/latest)
+[Play now](https://omerbenguigui.github.io/portfolio/play/index.html) · [Watch 4:00](https://omerbenguigui.github.io/portfolio/codebreaker.html) · [Solver](https://github.com/omerbenguigui/CodeBreaker-Game/blob/main/game.c) · [Tests](https://github.com/omerbenguigui/CodeBreaker-Game/actions) · [Windows](https://github.com/omerbenguigui/CodeBreaker-Game/releases/latest)
 
-<a href="https://omerbenguigui.github.io/portfolio/codebreaker.html"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/CodeBreaker-Game.png?v=full102" alt="Watch the Code Breaker walkthrough"/></a>
+<a href="https://omerbenguigui.github.io/portfolio/codebreaker.html"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/CodeBreaker-Game.png?v=full240" alt="Watch the Code Breaker walkthrough"/></a>

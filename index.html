@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio | Omer Benguigui</title>
+    <meta
+      name="description"
+      content="I study computer science at Holon Institute of Technology. My work ranges from investigating security alerts to building software that keeps data consistent across applications."
+    />
+    <meta property="og:title" content="Portfolio | Omer Benguigui" />
+    <meta
+      property="og:description"
+      content="I study computer science at Holon Institute of Technology. My work ranges from investigating security alerts to building software that keeps data consistent across applications."
+    />
+    <meta
+      property="og:image"
+      content="https://omerbenguigui.github.io/portfolio/share.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://omerbenguigui.github.io/portfolio/"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="alternate"
+      hreflang="he"
+      href="https://omerbenguigui.github.io/portfolio/he.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://omerbenguigui.github.io/portfolio/"
+    />
+    <link rel="stylesheet" href="main.css" />
+    <script defer src="main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#work">Skip to work</a>
+    <nav>
+      <a dir="ltr" class="mark" href="#">OB<span>.</span></a>
+      <div>
+        <a href="#work">Projects</a><a href="#about">About</a
+        ><a href="#contact">Contact</a>
+      </div>
+      <a id="switch" hreflang="he" href="he.html">עברית</a
+      ><button id="theme" aria-label="Toggle light mode" aria-pressed="false">
+        ☀
+      </button>
+    </nav>
+    <header>
+      <div class="intro">
+        <div class="status">Available for student &amp; junior roles</div>
+        <h1 dir="ltr">Omer<br />Benguigui<span>.</span></h1>
+        <strong
+          >Computer Science Student | Cybersecurity &amp; Software
+          Development</strong
+        >
+        <p>
+          I study computer science at Holon Institute of Technology. My work
+          ranges from investigating security alerts to building software that
+          keeps data consistent across applications.
+        </p>
+        <div class="actions">
+          <a class="btn" href="#work">Explore projects ↓</a
+          ><a class="outline" href="Omer-Benguigui.pdf" download
+            >Download CV ↓</a
+          >
+        </div>
+        <div class="actions secondary">
+          <a href="#cyberwatch">CyberWatch ↓</a
+          ><a href="#codebreaker">Code Breaker ↓</a>
+          <a href="https://github.com/omerbenguigui">GitHub ↗</a
+          ><a href="https://www.linkedin.com/in/omer-benguigui-04296835a/"
+            >LinkedIn ↗</a
+          ><a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="photo">
+        <div class="avatar">
+          <span aria-hidden="true">OB</span
+          ><img
+            src="https://avatars.githubusercontent.com/u/201634459?v=4"
+            referrerpolicy="no-referrer"
+            alt="Omer Benguigui"
+            fetchpriority="high"
+            id="portrait"
+          />
+        </div>
+        <small>Ashdod, Israel</small>
+      </div>
+    </header>
+    <main id="work">
+      <div class="eyebrow">PORTFOLIO &nbsp; / &nbsp; 01 — 05</div>
+      <h2>Selected work</h2>
+      <div class="filters" aria-label="Projects" role="group">
+        <button data-filter="all" aria-pressed="true">All</button
+        ><button data-filter="sec" aria-pressed="false">Security</button
+        ><button data-filter="net" aria-pressed="false">Networking</button
+        ><button data-filter="sys" aria-pressed="false">Systems</button
+        ><button data-filter="app" aria-pressed="false">Applications</button>
+      </div>
+      <div class="grid">
+        <article id="cyberwatch" data-tags="sec net sys">
+          <div class="visual">
+            <img src="cyber.webp" alt="CyberWatch" loading="lazy" />
+          </div>
+          <div class="copy">
+            <div class="eyebrow" dir="ltr">
+              01 / Python · C++20 · SQL · MITRE ATT&amp;CK
+            </div>
+            <h3 dir="ltr">CyberWatch</h3>
+            <p>
+              Investigate ten SOC cases, select evidence and export reports.
+              PulseLog charts CPU, RAM and disk usage and reads up to 16 logs in
+              parallel. Try the simulation online or run locally for live
+              readings.
+            </p>
+            <details>
+              <summary>Evidence &amp; results</summary>
+              <p>
+                I replayed 43 synthetic events in ten cases. Four of five
+                incidents triggered alerts. Two benign cases also triggered,
+                including scheduled inventory.
+              </p>
+            </details>
+            <div class="actions">
+              <a
+                class="btn"
+                href="https://cyberwatch-omer.impressiveoak17.chatgpt.site/"
+                >Live lab ↗</a
+              ><a
+                href="https://cyberwatch-omer.impressiveoak17.chatgpt.site/#investigations"
+                >10 investigations ↗</a
+              ><a
+                href="https://cyberwatch-omer.impressiveoak17.chatgpt.site/#monitoring"
+                >System monitoring ↗</a
+              ><button class="play" data-video="cyber" data-title="CyberWatch">
+                ▶ Watch 4:16</button
+              ><a href="https://github.com/omerbenguigui/CyberWatch"
+                >Source ↗</a
+              >
+              <a
+                href="https://github.com/omerbenguigui/CyberWatch/tree/main/PulseLog"
+                >Local setup ↗</a
+              >
+              <a href="cyberwatch.html">Video page</a>
+            </div>
+          </div>
+        </article>
+        <article id="chat" data-tags="net app">
+          <div class="visual">
+            <img
+              src="Python-Client-Server-Chat.webp"
+              alt="Client-server chat"
+              loading="lazy"
+            />
+          </div>
+          <div class="copy">
+            <div class="eyebrow" dir="ltr">02 / Python · TCP · TLS</div>
+            <h3 dir="ltr">Client-server chat</h3>
+            <p>
+              A slow reader can delay a whole chat room. I gave each connection
+              a bounded queue and tested group delivery.
+            </p>
+            <details>
+              <summary>Evidence &amp; results</summary>
+              <p>
+                With 32 local peers, median delivery was 1.291 ms across 50
+                measured broadcasts. The socket-pair test excludes network and
+                TLS overhead.
+              </p>
+            </details>
+            <div class="actions">
+              <button
+                class="play"
+                data-video="chat"
+                data-title="Client-server chat"
+              >
+                ▶ Watch 2:36</button
+              ><a
+                href="https://github.com/omerbenguigui/Python-Client-Server-Chat"
+                >Source ↗</a
+              >
+              <a
+                href="https://github.com/omerbenguigui/Python-Client-Server-Chat/tree/main/docs/network"
+                >Network analysis ↗</a
+              >
+              <a href="chat.html">Video page</a>
+            </div>
+          </div>
+        </article>
+        <article id="minimarket" data-tags="app">
+          <div class="visual">
+            <img
+              src="MiniMarket-C-Project.webp"
+              alt="MiniMarket"
+              loading="lazy"
+            />
+          </div>
+          <div class="copy">
+            <div class="eyebrow" dir="ltr">03 / C11 · Python · SQL</div>
+            <h3 dir="ltr">MiniMarket</h3>
+            <p>
+              Follow a discounted basket from checkout to a partial refund. The
+              C engine allocates refunds in cents to avoid rounding drift.
+            </p>
+            <details>
+              <summary>Evidence &amp; results</summary>
+              <p>
+                Returning one of two items restores its inventory and cost. Open
+                the receipt to review the related entries.
+              </p>
+              <p>
+                Run either app independently or open the same business in both
+                on one PC. To move between computers, export an encrypted backup
+                and restore it manually.
+              </p>
+            </details>
+            <div class="actions">
+              <button class="play" data-video="store" data-title="MiniMarket">
+                ▶ Watch 2:44</button
+              ><a href="https://github.com/omerbenguigui/MiniMarket-C-Project"
+                >Source ↗</a
+              ><a
+                href="https://github.com/omerbenguigui/MiniMarket-C-Project/releases/latest"
+                >Windows ↓</a
+              >
+              <a
+                href="https://github.com/omerbenguigui/MiniMarket-C-Project/blob/main/studio/README.md#two-windows-one-business"
+                >Connect the ledger ↗</a
+              >
+              <a href="minimarket.html">Video page</a>
+            </div>
+          </div>
+        </article>
+        <article id="budget" data-tags="app">
+          <div class="visual">
+            <img src="Budget-System.webp" alt="Budget Manager" loading="lazy" />
+          </div>
+          <div class="copy">
+            <div class="eyebrow" dir="ltr">04 / C11 · Python · SQL</div>
+            <h3 dir="ltr">Budget Manager</h3>
+            <p>
+              Compare six months of cash flow and profit, then open the
+              underlying ledger. Version checks protect edits across local
+              windows.
+            </p>
+            <details>
+              <summary>Evidence &amp; results</summary>
+              <p>
+                A simulated transfer test restored stock of 9, cash of 5.55 and
+                profit of 3.55 after a partial refund.
+              </p>
+              <p>
+                Run either app independently or open the same business in both
+                on one PC. To move between computers, export an encrypted backup
+                and restore it manually.
+              </p>
+            </details>
+            <div class="actions">
+              <button
+                class="play"
+                data-video="budget"
+                data-title="Budget Manager"
+              >
+                ▶ Watch 2:52</button
+              ><a href="https://github.com/omerbenguigui/Budget-System"
+                >Source ↗</a
+              ><a
+                href="https://github.com/omerbenguigui/Budget-System/releases/latest"
+                >Windows ↓</a
+              >
+              <a
+                href="https://github.com/omerbenguigui/omerbenguigui/tree/main/integration"
+                >Restore test ↗</a
+              >
+              <a href="budget.html">Video page</a>
+            </div>
+          </div>
+        </article>
+        <article id="codebreaker" data-tags="app sys">
+          <div class="visual">
+            <img
+              src="CodeBreaker-Game.webp"
+              alt="Code Breaker"
+              loading="lazy"
+            />
+          </div>
+          <div class="copy">
+            <div class="eyebrow" dir="ltr">05 / C11 · WebAssembly</div>
+            <h3 dir="ltr">Code Breaker</h3>
+            <p>
+              Play four modes on mobile or desktop with the original C engine
+              running in WebAssembly. Sign in to continue your solo game across
+              devices.
+            </p>
+            <details>
+              <summary>Evidence &amp; results</summary>
+              <p>
+                Across 32 sampled Expert codes the mean dropped from 6.62 to
+                6.28 guesses. Results depend on the sample.
+              </p>
+            </details>
+            <div class="actions">
+              <a class="btn" href="play/index.html">Play now ↗</a
+              ><button class="play" data-video="code" data-title="Code Breaker">
+                ▶ Watch 1:42</button
+              ><a href="https://github.com/omerbenguigui/CodeBreaker-Game"
+                >Source ↗</a
+              ><a
+                href="https://github.com/omerbenguigui/CodeBreaker-Game/releases/latest"
+                >Windows ↓</a
+              >
+              <a
+                href="https://github.com/omerbenguigui/CodeBreaker-Game/tree/main/web"
+                >Cross-device saves ↗</a
+              >
+              <a href="codebreaker.html">Video page</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <section id="about">
+        <h2>About me</h2>
+        <div class="story">
+          <div>
+            <p class="lead">
+              I’m Omer, a computer science student at HIT. I’m curious about
+              what happens when software behaves in unexpected ways.
+            </p>
+            <p>
+              In <a href="#cyberwatch">CyberWatch</a>, a scheduled inventory
+              scan can trigger the same alert as suspicious activity. I built a
+              lab where you can trace the events, select evidence and decide
+              whether to escalate the case.
+            </p>
+            <p>
+              My <a href="#chat">Python chat server</a> started with a different
+              question. How can a room keep moving when one client reads slowly?
+              I gave each connection its own message queue and tested delivery
+              with up to 32 local clients.
+            </p>
+          </div>
+          <aside>
+            <b>What I’m looking for</b>
+            <p>
+              A student or junior role in cybersecurity, SOC analysis or
+              software development. I want to work with a team where I can
+              investigate problems, write code and test my solutions.
+            </p>
+            <p>Ashdod, Israel · Hebrew and English</p>
+            <a href="#contact">Get in touch →</a>
+          </aside>
+        </div>
+        <div class="about">
+          <div class="timeline">
+            <div>
+              <bdi>2025 – 2027</bdi>
+              <p>
+                B.Sc. in Computer Science, HIT · GPA 82/100 · Expected July 2027
+              </p>
+            </div>
+            <div>
+              <bdi>2019 – 2022</bdi>
+              <p>Military service · Logistics and operational support</p>
+            </div>
+            <div>
+              <bdi>2016 – Present</bdi>
+              <p>Restaurant service, cooking and delivery support</p>
+            </div>
+          </div>
+          <div class="skills">
+            <div>
+              <span aria-hidden="true">&lt;/&gt;</span><b>Programming</b>
+              <p>C, C++, C#, Python, basic Java</p>
+            </div>
+            <div>
+              <span aria-hidden="true">◎</span><b>Security &amp; networks</b>
+              <p>Event monitoring, TCP/IP, sockets, TLS</p>
+            </div>
+            <div>
+              <span aria-hidden="true">▤</span><b>Data</b>
+              <p>SQL</p>
+            </div>
+            <div>
+              <span aria-hidden="true">⌘</span><b>Tools</b>
+              <p>Git, GitHub Actions, Visual Studio, Linux, PowerShell</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="eyebrow">Contact</div>
+      <h2>Let’s talk.</h2>
+      <p>
+        I’m looking for a student or junior role in cybersecurity or software
+        development.
+      </p>
+      <div class="actions">
+        <a class="btn" href="mailto:omerbenguigui16@gmail.com">Email me</a
+        ><a href="https://www.linkedin.com/in/omer-benguigui-04296835a/"
+          >LinkedIn ↗</a
+        ><a href="https://github.com/omerbenguigui">GitHub ↗</a
+        ><a href="Omer-Benguigui.pdf" download>Download CV ↓</a>
+      </div>
+    </footer>
+    <dialog aria-labelledby="movieTitle">
+      <form method="dialog">
+        <strong id="movieTitle"></strong><button aria-label="Close">✕</button>
+      </form>
+      <video controls playsinline preload="metadata"></video
+      ><a id="save" download>Download video ↓</a>
+    </dialog>
+  </body>
+</html>

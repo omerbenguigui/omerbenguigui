@@ -72,4 +72,4 @@ Play in English or Hebrew on a phone or PC. The browser runs the C engine throug
 
 [Play now](https://omerbenguigui.github.io/portfolio/play/index.html) · [Watch 4:00](https://omerbenguigui.github.io/portfolio/codebreaker.html) · [Solver](https://github.com/omerbenguigui/CodeBreaker-Game/blob/main/game.c) · [Tests](https://github.com/omerbenguigui/CodeBreaker-Game/actions) · [Windows](https://github.com/omerbenguigui/CodeBreaker-Game/releases/latest)
 
-<a href="https://omerbenguigui.github.io/portfolio/codebreaker.html"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/CodeBreaker-tour-05.png" alt="Watch Code Breaker · 4:00"/></a>
+<a href="https://omerbenguigui.github.io/portfolio/codebreaker.html"><img width="800" src="https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/CodeBreaker-violet.png" alt="Watch Code Breaker · 4:00"/></a>

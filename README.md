@@ -4,7 +4,7 @@ I study computer science at **Holon Institute of Technology (HIT)** and live in 
 
 I’m looking for a **student or junior role in cybersecurity, SOC analysis, networking or software development**.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00695e?style=flat-square)](https://omerbenguigui.github.io/portfolio/) [![Public CV](https://img.shields.io/badge/CV-PDF-163344?style=flat-square)](https://omerbenguigui.github.io/portfolio/Omer-Benguigui.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1666A1?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/omer-benguigui-04296835a/) [![Email](https://img.shields.io/badge/Email-163344?style=flat-square&logo=gmail&logoColor=white)](mailto:omerbenguigui16@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00695e?style=flat-square)](https://omerbenguigui.github.io/portfolio/) [![Public CV](https://img.shields.io/badge/CV-PDF-163344?style=flat-square)](https://omerbenguigui.github.io/portfolio/Omer-Benguigui.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1666A1?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/omer-benguigui/) [![Email](https://img.shields.io/badge/Email-163344?style=flat-square&logo=gmail&logoColor=white)](mailto:omerbenguigui16@gmail.com)
 
 **Programming** · C, C++ and Python  
 **Data** · SQL  

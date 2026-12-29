@@ -10,7 +10,7 @@ I’m looking for a **student or junior role in cybersecurity, SOC analysis, net
 **Data** · SQL  
 **Focus** · Cybersecurity, networking and software development
 
-**Try in your browser** · [Investigate an alert](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#investigations) · [Explore system monitoring](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#monitoring) · [Play Code Breaker](https://omerbenguigui.github.io/portfolio/play/index.html) · [תיק עבודות בעברית](https://omerbenguigui.github.io/portfolio/he.html)
+**Try in your browser** · [Investigate an alert](https://omerbenguigui.github.io/portfolio/lab/#investigations) · [Explore system monitoring](https://omerbenguigui.github.io/portfolio/lab/#monitoring) · [Play Code Breaker](https://omerbenguigui.github.io/portfolio/play/index.html) · [תיק עבודות בעברית](https://omerbenguigui.github.io/portfolio/he.html)
 
 ## Security and networking
 
@@ -18,9 +18,9 @@ I’m looking for a **student or junior role in cybersecurity, SOC analysis, net
 
 **Python · C++20 · JavaScript · SQL**
 
-[Open the live SOC lab](https://cyberwatch-omer.impressiveoak17.chatgpt.site/) or [review my ten investigations](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#investigations). I replayed 43 synthetic events through the Python detector and documented what it caught, two false alarms and one missed incident.
+[Open the live SOC lab](https://omerbenguigui.github.io/portfolio/lab/) or [review my ten investigations](https://omerbenguigui.github.io/portfolio/lab/#investigations). I replayed 43 synthetic events through the Python detector and documented what it caught, two false alarms and one missed incident.
 
-[System monitoring](https://cyberwatch-omer.impressiveoak17.chatgpt.site/#monitoring) uses simulated data in the browser demo. In the [local setup](https://github.com/omerbenguigui/CyberWatch/tree/main/PulseLog), Node.js reads CPU, memory and disk usage, and C++20 threads count log levels across up to 16 files.
+[System monitoring](https://omerbenguigui.github.io/portfolio/lab/#monitoring) uses simulated data in the browser demo. In the [local setup](https://github.com/omerbenguigui/CyberWatch/tree/main/PulseLog), Node.js reads CPU, memory and disk usage, and C++20 threads count log levels across up to 16 files.
 
 [Watch 4:16](https://omerbenguigui.github.io/portfolio/cyberwatch.html) · [Detection rules](https://github.com/omerbenguigui/CyberWatch/blob/main/app/detection.py) · [Tests](https://github.com/omerbenguigui/CyberWatch/actions) · [Lab guide](https://github.com/omerbenguigui/CyberWatch#readme)
 

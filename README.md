@@ -1,6 +1,8 @@
 ![Omer Benguigui · Computer Science Student | Cybersecurity & Software Development](https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/cover.svg?v=3)
 
-I study computer science at **Holon Institute of Technology (HIT)** and live in Ashdod, Israel. I built [CyberWatch](https://github.com/omerbenguigui/CyberWatch) to practice deciding when a security alert warrants escalation and documenting the evidence behind each decision.
+I’m a **Computer Science student at Holon Institute of Technology (HIT)** and work as a **Cybersecurity Student at Lahav 433, Israel Police**. I’m based in Ashdod, Israel.
+
+As an independent project, I built [CyberWatch](https://github.com/omerbenguigui/CyberWatch) to practice deciding when a security alert warrants escalation and documenting the evidence behind each decision.
 
 I’m looking for a **student or junior role in cybersecurity, SOC analysis, networking or software development**.
 
